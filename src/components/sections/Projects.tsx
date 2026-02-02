@@ -4,7 +4,6 @@ import { PROJECTS } from "@/lib/data";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { Github, ExternalLink } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
 
 export default function Projects() {
     return (
